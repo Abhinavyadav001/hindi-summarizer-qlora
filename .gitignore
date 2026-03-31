@@ -1,0 +1,6 @@
+.env
+.gradio/
+hindi-summarizer-final/
+hindi-summarizer-gemma/
+__pycache__/
+*.pyc
